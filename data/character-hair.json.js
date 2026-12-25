@@ -1,0 +1,1 @@
+(window.PACK=window.PACK||{})["character/hair.json"]="H4sIAB6HLmsA/xXMOwoCQRBF0a0UHfc09epfsxWZwNBAMRTEvUtnlxuc73iNk1KYedJ4j5Nkx/Ox9+3o1SgLzfY2Reekw5dFOQOGRgYw6ejlyZwd6VBO9Wsj989GaqWku7h3GWISckE0i6NYK0J0EmQxmttNukyr4/r9ARpkoqicAAAA"
